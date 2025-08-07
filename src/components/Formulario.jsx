@@ -69,7 +69,7 @@ const Formulario = () => {
                                 {indiceEditar === null ? 'Registrar' : "Actualizar"}</button>
                             </div>
                        </form>
-                       <h2 className='text-danger-emphasis'>Usuarios Registradoss</h2>
+                       <h2 className='text-danger-emphasis'>Usuarios Registrados</h2>
                        <ul className='list-group'>
                             {
                                 
